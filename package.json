@@ -1,0 +1,20 @@
+{
+  "name": "incantationbowl",
+  "version": "1.0.0",
+  "description": "An interactive 3D exploration of an Aramaic Incantation Bowl",
+  "scripts": {
+    "start": "npx http-server . -p 3000",
+    "build": "echo 'Static site - no build needed'",
+    "predeploy": "npm run build",
+    "deploy": "npx gh-pages -d ."
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/olivia-em/incantationbowl.git"
+  },
+  "homepage": "https://olivia-em.github.io/incantationbowl/"
+}
